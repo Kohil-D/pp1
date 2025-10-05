@@ -1,5 +1,5 @@
 # Streamlit secrets - NEVER commit this!
-.streamlit/secrets.toml
+Streamlit/.streamlit/secrets.toml
 
 # Python
 __pycache__/
@@ -17,4 +17,5 @@ env/
 .DS_Store
 
 # Streamlit cache
+
 .streamlit/cache/
